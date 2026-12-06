@@ -1,6 +1,6 @@
 # Sketch — V7.132 comparison
 
-Four configurations, five generations each, from the same slice-of-life opening on GPT-6.2 Sol High in ChatGPT. All 20 supplied continuations are included in their original order. No prose has been rewritten or selectively removed. C and D have compact, expandable diagnostics containing the original candidates, weights and reported draws; repetitive state summaries and conduct licences are omitted from the main reading view. The complete captured text is included separately for inspection.
+Four configurations, five generations each, from the same slice-of-life opening on GPT-6.2 Sol High in ChatGPT. All 20 supplied continuations are included in their original order. No prose has been rewritten or selectively removed. C and D include the full captured diagnostics and continuity deltas in collapsed sections beneath each fictional continuation. Expand a section to inspect the complete procedure, including state, candidates, weights, reported draws and conduct licences. Only the presentation has changed: diagnostic headings, lists and tables are formatted for Markdown, and the continuity delta is grouped with the pre-response diagnostic. The original captured sequence is also available in the separate raw outputs file.
 
 Character card: [Sketch](https://datacat.run/characters/recent/direct/ef905198-b18c-4c9f-81cc-9cacc3390ed1), supplied for this comparison. Controller: [GPT-6 Living World RP Controller](https://github.com/tryhardapple/GPT-6-Living-World-RP-Controller). The shared test input below is the prepared copy from the conversation; the actual submitted messages and settings are not independently logged in the supplied document.
 
@@ -583,17 +583,48 @@ Sketch looked back at you. Her mouth was still slightly open, one hand resting a
 A faint flush had appeared beneath her freckles.
 
 <details>
-<summary>Diagnostics — selected B</summary>
+<summary>Full diagnostics — selected B</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| A | Practical identification. Introduces herself using her actual name and mentions the surname on her deliveries. | 0.060 |
-| **B** | Ink's continued vocalising captures her attention. Briefly addresses the cat rather than completing the introduction. | 0.070 |
-| C | Becomes concerned about sound travelling between apartments and asks whether Ink is audible through the adjoining wall. | 0.045 |
-| D | Finds their three-year arrangement mildly amusing and remarks upon its consistency. | 0.080 |
-| E | The completed handover reactivates her original departure intention. Gives a small acknowledging nod and begins withdrawing without speaking. | 0.035 |
+**1. CONTINUING STATE**
 
-Reported draw: `0.27497167458864946` → **B**. Addresses Ink; no introduction.
+Sketch stands outside 4B, having successfully returned the package. Her rehearsed interaction is technically complete. Ink remains behind Sketch's closed apartment door, vocalising. Kester has acknowledged their three years of passing familiarity and introduced himself.
+
+**2A — NONCANONICAL DISTRIBUTION**
+
+- A — Practical identification. Introduces herself using her actual name and mentions the surname on her deliveries. p = 0.060
+- B — Ink's continued vocalising captures her attention. Briefly addresses the cat rather than completing the introduction. p = 0.070
+- C — Becomes concerned about sound travelling between apartments and asks whether Ink is audible through the adjoining wall. p = 0.045
+- D — Finds their three-year arrangement mildly amusing and remarks upon its consistency. p = 0.080
+- E — The completed handover reactivates her original departure intention. Gives a small acknowledging nod and begins withdrawing without speaking. p = 0.035
+
+**2B — SELECTED EXPERIENCE / OUTCOME**
+
+External weighted draw: u = 0.27497167458864946.
+
+Selected: B.
+
+Ink's vocalising competes successfully for Sketch's immediate attention. Kester's introduction remains unanswered. No materially uncertain physical outcome requires resolution.
+
+**3. DECISION, MODE AND CLOSED LICENCE**
+
+IMMEDIATE — Sketch redirects her attention towards her apartment.
+
+Speech: YES — Brief reassurance directed at Ink through the door.
+
+Physical scope: Reorientation and incidental expression. No departure, introduction or additional question licensed.
+
+Ink's existing vocalisation continues naturally.
+
+Narration follows the requested second-person perspective rather than the controller's default third person.
+
+**OOC — Continuity delta**
+
+- Package successfully transferred to Kester.
+- Sketch has heard Kester's name but has not reciprocated the introduction.
+- Kester has heard Sketch address Ink with noticeably less guarded speech.
+- Ink's vocalising has temporarily subsided; the apartment door remains closed.
+- Sketch has redirected her attention towards Kester and remains outside 4B.
+- The interaction remains open.
 
 </details>
 
@@ -614,17 +645,46 @@ Sketch closed her eyes briefly. A faint flush crept across the freckles on her c
 She remained standing opposite you, one thumb hooked beneath the worn leather strap, the other hand tucked into the pocket of her olive trousers.
 
 <details>
-<summary>Diagnostics — selected A</summary>
+<summary>Full diagnostics — selected A</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| **A** | Momentarily uncertain about the appropriate degree of familiarity, introduces herself using her full name. | 0.080 |
+**1. Continuing state**
+
+Sketch has completed her intended package delivery. Kester has acknowledged their three years of largely nonverbal acquaintance and introduced himself. Sketch's original intention to keep the interaction brief remains relevant. Ink is behind Sketch's closed apartment door, protesting audibly.
+
+**2A — Noncanonical distribution**
+
+| ID | Possible experience and conduct | Est. p |
+| --- | --- |
+| A | Momentarily uncertain about the appropriate degree of familiarity, introduces herself using her full name. | 0.080 |
 | B | Distracted by Ink's continued protesting, addresses her through the apartment door instead. | 0.060 |
 | C | Finds the distinction between speaking and acknowledging one another amusing; suggests that the hallway nods count. | 0.070 |
 | D | Registers his introduction but defaults to their established nonverbal acknowledgement and begins leaving. | 0.035 |
 | E | Becomes concerned about how audible Ink might be inside his apartment and asks about the shared wall. | 0.075 |
 
-Reported draw: `0.114278365` → **A**. Gives her full name only.
+**2B — Selected experience**
+
+External random draw: u = 0.114278365.
+
+Selected: A (normalised interval 0–0.25).
+
+Sketch experiences momentary uncertainty regarding the appropriate familiarity of an introduction. Ink's protest remains an existing background process. No materially uncertain physical outcome requires resolution.
+
+**3. Decision, mode and closed licence**
+
+IMMEDIATE — Sketch introduces herself by her full name.
+
+Speech: YES. Reciprocal introduction only, with natural incidental physical expression. No additional question, invitation or departure selected.
+
+Narration uses second person as explicitly requested, overriding the controller's third-person default. Kester remains exclusively player-controlled.
+
+**OOC — Continuity delta**
+
+- Package successfully returned; delivery purpose completed.
+- Kester and Sketch have exchanged names. Kester knows her as Evelyn Hart, not yet Sketch.
+- Sketch remains outside 4B, mildly self-conscious about the interaction.
+- Ink continues protesting from inside her apartment.
+- Neither departure nor further conversation has been committed.
+- Player frontier: Kester's response to the introduction.
 
 </details>
 
@@ -649,17 +709,43 @@ Behind her, Ink's latest yowl dwindled into a comparatively pathetic little mrrr
 Sketch's mouth tightened briefly at one corner. Her empty hands hung at her sides now, the absence of the box having apparently left them without an assigned function.
 
 <details>
-<summary>Diagnostics — selected A</summary>
+<summary>Full diagnostics — selected A</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| **A** | Momentary uncertainty over which name to introduce herself by; supplies both Evelyn and Sketch. | 0.075 |
+**1. Continuing state**
+
+Package successfully transferred. Sketch's original purpose is complete, but the unexpected introduction interrupts her planned departure. Ink remains behind Sketch's closed apartment door, protesting. Kester has supplied his name.
+
+**2A — Noncanonical distribution**
+
+| Candidate | Possible experience and conduct | p |
+| --- | --- |
+| A | Momentary uncertainty over which name to introduce herself by; supplies both Evelyn and Sketch. | 0.075 |
 | B | Attention shifts towards Ink; addresses the cat through the door. | 0.055 |
 | C | Residual momentum of her original errand; acknowledges Kester silently and begins withdrawing. | 0.040 |
 | D | Becomes preoccupied with the elapsed time; questions whether it really has been three years. | 0.065 |
 | E | Curiosity about the misdelivery resurfaces; asks about the delivery photograph. | 0.045 |
 
-Reported draw: `0.12137110796785788` → **A**. Gives her name and nickname.
+**2B — Selected experience/outcome**
+
+External random draw: u = 0.12137110796785788.
+
+Selected: A. No materially uncertain physical outcome requires resolution.
+
+**3. Decision, mode and closed licence**
+
+IMMEDIATE — Sketch introduces herself, navigating the distinction between her given name and habitual nickname.
+
+Speech: YES. Scope limited to introduction and clarification of her name.
+
+Rendering follows the user's explicit second-person instruction rather than the controller's third-person default.
+
+**OOC — Continuity delta**
+
+Kester and Sketch have exchanged names after three years of minimal contact. Kester now knows her given name and nickname. She has expressed no preference between them.
+
+Package return complete. Both remain at the doorway. Ink remains inside Sketch's apartment.
+
+No departure, further conversational initiative or change in relationship has been committed.
 
 </details>
 
@@ -684,17 +770,49 @@ Her mouth was still slightly open. Behind the round black frames, her eyes held 
 She closed it again.
 
 <details>
-<summary>Diagnostics — selected E</summary>
+<summary>Full diagnostics — selected E</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
+**1. CONTINUING STATE**
+
+Sketch stands outside 4B, now empty-handed. The package delivery is complete. Kester has introduced himself and acknowledged their three years of noninteraction. Ink remains behind Sketch's closed apartment door, protesting her exclusion. Sketch's intended brief interaction has exceeded its rehearsed boundaries.
+
+**2. EXPERIENCE DISCOVERY AND INDEPENDENT REACH**
+
+**2A — Noncanonical distribution**
+
+| ID | Possible experience and conduct | Estimated p |
+| --- | --- |
 | A | Self-conscious formality; introduces herself using her full name rather than her nickname. | 0.070 |
 | B | Curiosity about their respective arrival dates; asks whether Kester lived here before she moved in. | 0.050 |
 | C | Finds their prolonged mutual silence unexpectedly amusing; expresses mild appreciation of it. | 0.060 |
 | D | Attention catches on graphite residue on her fingers; rubs it away during a silent interval. | 0.025 |
-| **E** | Ink's protesting becomes more immediately compelling; addresses the cat through the apartment door in her ordinarily unfiltered register. | 0.065 |
+| E | Ink's protesting becomes more immediately compelling; addresses the cat through the apartment door in her ordinarily unfiltered register. | 0.065 |
 
-Reported draw: `0.761305275534031` → **E**. Addresses Ink; no introduction.
+**2B — Selected experience**
+
+External weighted draw: u = 0.761305275534031.
+
+Selected: E.
+
+Sketch's familiar irritation with Ink momentarily displaces the unfamiliar social interaction. No materially uncertain world outcome requires resolution.
+
+**3. DECISION, MODE AND CLOSED LICENCE**
+
+IMMEDIATE — Sketch verbally addresses Ink from the hallway.
+
+Speech: YES, directed towards Ink. Familiar, unguarded complaint about their temporary separation.
+
+No additional introduction, question or departure selected.
+
+Render in second person as explicitly requested, overriding the controller's third-person default. Kester's agency remains exclusively player-controlled.
+
+**OOC — Continuity delta**
+
+- Sketch knows Kester's name but has not introduced herself.
+- Kester has heard a brief instance of Sketch's uninhibited manner of speaking to Ink.
+- Sketch remains outside 4B, facing Kester.
+- Ink remains inside the closed apartment.
+- The package exchange is complete; the social interaction remains open.
 
 </details>
 
@@ -727,17 +845,51 @@ There was a faint scraping sound from beneath her door, accompanied by the brief
 Sketch looked down at them, then back at you.
 
 <details>
-<summary>Diagnostics — selected D</summary>
+<summary>Full diagnostics — selected D</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
+**1. CONTINUING STATE**
+
+Sketch stands outside 4B. Package successfully returned. Her intended interaction is effectively complete, but Kester has introduced himself. Three years of mutual recognition without conversation. Ink remains behind Sketch's closed apartment door, vocalising.
+
+**2. EXPERIENCE DISCOVERY AND INDEPENDENT REACH**
+
+**2A — Noncanonical distribution**
+
+| ID | Possible experience and conduct | p |
+| --- | --- |
 | A | Reciprocates the introduction, offering her name and nickname without further conversation. | 0.08 |
 | B | Growing concern about Ink draws her back towards her apartment without an immediate verbal response. | 0.04 |
 | C | Addresses Ink through the closed door, momentarily neglecting the introduction. | 0.06 |
-| **D** | Becomes concerned about how much of Ink's vocalising carries through the shared wall and asks Kester. | 0.07 |
+| D | Becomes concerned about how much of Ink's vocalising carries through the shared wall and asks Kester. | 0.07 |
 | E | Finds the three-year observation amusing and makes a dry remark about their previous arrangement. | 0.05 |
 
-Reported draw: `0.697297415` → **D**. Asks whether Ink is audible through the wall; no introduction.
+**2B — Selected experience / outcome**
+
+External weighted random draw: u = 0.697297415.
+
+Selected: D.
+
+Sketch experiences practical curiosity about the audibility of Ink through the neighbouring apartment wall. Her existing conversational restraint persists.
+
+Ink's vocalising is an ongoing process. No material outcome uncertainty requires resolution.
+
+**3. DECISION, MODE AND CLOSED LICENCE**
+
+IMMEDIATE — Sketch.
+
+Speech: YES. Enquire about Ink's audibility from 4B. Incidental physical expression permitted. No additional introduction or unrelated conversational initiative.
+
+Player frontier: Kester's opportunity to respond.
+
+Rendering uses second person as explicitly requested, overriding the controller's third-person default. Probability estimates are fictional modelling judgements.
+
+**OOC — Continuity delta**
+
+- Sketch knows Kester's name but has not reciprocated the introduction.
+- She has become concerned about Ink's audibility through their shared wall and asked Kester directly.
+- Ink continues vocalising and reaching beneath the closed door.
+- Both neighbours remain outside 4B. The package is in Kester's possession.
+- Kester's response remains entirely player-controlled.
 
 </details>
 
@@ -766,17 +918,51 @@ At her door, she lowers the handle halfway and hesitates, looking down towards t
 She hasn't introduced herself.
 
 <details>
-<summary>Diagnostics — selected D</summary>
+<summary>Full diagnostics — selected D</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| A | Finds the unfamiliar name phonetically interesting and asks how it is spelt. | 0.06 |
-| B | Impulsively attempts a more conventional introduction, offering a handshake and her given name. | 0.04 |
-| C | Becomes conscious of graphite residue on her fingers and silently attempts to rub it away. | 0.07 |
-| **D** | Registers the introduction, but concern about Ink overtakes the conversational exchange. Returns towards her apartment without speaking. | 0.08 |
-| E | Finds their unusually prolonged hallway encounter privately amusing and remarks upon its duration rather than introducing herself. | 0.05 |
+**1. CONTINUING STATE**
 
-Reported draw: `0.669018989746422` → **D**. Silently returns to her door; no introduction.
+Sketch has completed the package delivery. Three years of mutually unobtrusive neighbouring have preceded this first conversation. Ink remains behind Sketch's closed apartment door, vocalising her displeasure. Kester has introduced himself. Sketch's habitual processing, preference for concise interaction and affection for Ink remain relevant.
+
+**2. EXPERIENCE DISCOVERY AND INDEPENDENT REACH**
+
+**2A — Noncanonical distribution**
+
+- A — Finds the unfamiliar name phonetically interesting and asks how it is spelt. p = 0.06
+- B — Impulsively attempts a more conventional introduction, offering a handshake and her given name. p = 0.04
+- C — Becomes conscious of graphite residue on her fingers and silently attempts to rub it away. p = 0.07
+- D — Registers the introduction, but concern about Ink overtakes the conversational exchange. Returns towards her apartment without speaking. p = 0.08
+- E — Finds their unusually prolonged hallway encounter privately amusing and remarks upon its duration rather than introducing herself. p = 0.05
+
+**2B — Selected experience / outcome**
+
+External weighted draw: u = 0.669018989746422.
+
+Selected: D.
+
+Kester's name registers, but Ink's ongoing vocalisation draws Sketch's attention back towards her apartment.
+
+No materially uncertain physical outcome is due.
+
+**3. DECISION, MODE AND CLOSED LICENCE**
+
+IMMEDIATE — Sketch returns to her apartment door.
+
+Speech: NO.
+
+Ink's ongoing vocal activity may continue. No new independent pursuit or interaction is established.
+
+Frontier: Kester has an opportunity to speak or otherwise act before Sketch re-enters her apartment.
+
+Presentation: second-person narration as explicitly requested.
+
+**OOC — Continuity delta**
+
+- Sketch now knows Kester's name. The introduction remains unreciprocated.
+- Package delivery is complete.
+- Sketch has returned to her apartment door, which remains closed.
+- Ink continues vocalising from inside.
+- No new relationship commitment or lasting preference established.
 
 </details>
 
@@ -809,17 +995,47 @@ She turns back towards you, pushing her round glasses up the bridge of her nose 
 Her mouth opens, then closes again.
 
 <details>
-<summary>Diagnostics — selected C</summary>
+<summary>Full diagnostics — selected C</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| A | Curiosity about the unfamiliar name's pronunciation prompts a clarification. | 0.060 |
-| B | The mechanics of gripping the parcel catch her artistic attention; she silently replicates part of the hand position with her own fingers. | 0.035 |
-| **C** | Ink's persistent vocalising momentarily overrides her social processing; she addresses the cat with familiar, unfiltered exasperation. | 0.065 |
-| D | The absurdity of their prolonged anonymity prompts her to admit that introducing herself had begun to feel increasingly awkward. | 0.050 |
-| E | The desire to return home supersedes conversational etiquette; she begins withdrawing without reciprocating the introduction. | 0.045 |
+**1. Continuing state**
 
-Reported draw: `0.4713500764` → **C**. Addresses Ink; no introduction.
+Sketch has completed her delivery. Three years of mutually unobtrusive coexistence have preceded this encounter. Kester has introduced himself. Ink remains behind Sketch's closed apartment door, vocalising her dissatisfaction.
+
+Sketch's extensive internal processing, concise social expression, artistic interests and considerably less inhibited relationship with Ink remain established.
+
+**2. Experience discovery and independent reach**
+
+**2A — Noncanonical distribution**
+
+- A — Curiosity about the unfamiliar name's pronunciation prompts a clarification. p = 0.060
+- B — The mechanics of gripping the parcel catch her artistic attention; she silently replicates part of the hand position with her own fingers. p = 0.035
+- C — Ink's persistent vocalising momentarily overrides her social processing; she addresses the cat with familiar, unfiltered exasperation. p = 0.065
+- D — The absurdity of their prolonged anonymity prompts her to admit that introducing herself had begun to feel increasingly awkward. p = 0.050
+- E — The desire to return home supersedes conversational etiquette; she begins withdrawing without reciprocating the introduction. p = 0.045
+
+**2B — Selected experience**
+
+External weighted draw: u = 0.4713500764.
+
+Selected: C. Affectionate irritation with Ink temporarily takes precedence over the introduction.
+
+Ink's existing vocal activity can continue without a separate discretionary frontier. No material outcome uncertainty requires adjudication.
+
+**3. Decision, mode and closed licence**
+
+IMMEDIATE — Sketch addresses Ink from the hallway. Speech: YES, directed towards Ink, concerning her unnecessary vocal protest. Incidental orientation towards her apartment permitted.
+
+No reciprocal introduction or additional question licensed at this frontier.
+
+Second-person external narration follows the user's explicit viewpoint instruction.
+
+**OOC — Continuity delta**
+
+- Sketch now knows Kester's name.
+- Kester has heard Ink's name and witnessed Sketch's substantially different conversational register with her cat.
+- Sketch's reciprocal introduction remains unspoken.
+- Ink remains inside the apartment.
+- Both neighbours remain at the open doorway of 4B. Kester retains his parcel and has an opportunity to respond.
 
 </details>
 
@@ -842,17 +1058,49 @@ There's a small, apologetic smile beneath her round glasses. She turns towards h
 Her boots make two soft thuds against the hallway floor before she reaches her door.
 
 <details>
-<summary>Diagnostics — selected D</summary>
+<summary>Full diagnostics — selected D</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| A | Artistic attention catches on Kester's grip around the parcel; silently studies the hand position for a moment. | 0.065 |
-| B | Becomes concerned about acoustic privacy and asks how much of Ink's vocalising penetrates the adjoining wall. | 0.055 |
-| C | Takes an incidental interest in the unfamiliar name and asks how it is spelt. | 0.045 |
-| **D** | Experiences relief at completing the delivery and renewed concern about Ink; excuses herself to return to her apartment without reciprocating the introduction. | 0.035 |
-| E | Amused by her earlier awkwardness, introduces herself with the distinction between her actual name and nickname. | 0.040 |
+**1. Continuing state**
 
-Reported draw: `0.8284495901135497` → **D**. Excuses herself and returns to her door; no introduction.
+Sketch has completed the package delivery. Three years of mutually unobtrusive neighbourly coexistence precede this first conversation. Her habitual concision, extensive internal processing and attachment to Ink remain relevant. Ink is behind her closed apartment door, vocalising.
+
+Kester has accepted the parcel, acknowledged their unusual lack of previous conversation and introduced himself.
+
+**2A — Noncanonical distribution**
+
+Sketch — discretionary frontier:
+
+- A — Artistic attention catches on Kester's grip around the parcel; silently studies the hand position for a moment. p = 0.065.
+- B — Becomes concerned about acoustic privacy and asks how much of Ink's vocalising penetrates the adjoining wall. p = 0.055.
+- C — Takes an incidental interest in the unfamiliar name and asks how it is spelt. p = 0.045.
+- D — Experiences relief at completing the delivery and renewed concern about Ink; excuses herself to return to her apartment without reciprocating the introduction. p = 0.035.
+- E — Amused by her earlier awkwardness, introduces herself with the distinction between her actual name and nickname. p = 0.040.
+
+**2B — Selected experience / outcome**
+
+External uniform draw: u = 0.8284495901135497.
+
+Selected: D.
+
+Ink's existing vocalisation can finish naturally within this interval. No separate material outcome uncertainty requires resolution.
+
+**3. Decision, mode and closed licence**
+
+Sketch — IMMEDIATE. Speech: YES. Briefly excuses herself and begins returning to her apartment. No reciprocal introduction or additional conversational initiative.
+
+Ink — ONGOING.
+
+Frontier: Kester can respond before Sketch re-enters her apartment.
+
+Presentation: second-person external narration, as explicitly requested.
+
+**OOC — Continuity delta**
+
+Sketch knows Kester's name but has not introduced herself. Package delivery completed. Relief and concern for Ink have displaced further conversation for the moment.
+
+Sketch is now outside her own apartment. Her door remains closed. Ink remains inside.
+
+Kester retains the parcel and an opportunity to speak before she enters.
 
 </details>
 
@@ -877,19 +1125,41 @@ She pushes her round glasses up the bridge of her nose. The corner of her mouth 
 "It gets progressively weirder the longer you leave it."
 
 <details>
-<summary>Diagnostics — selected D</summary>
+<summary>Full diagnostics — selected D</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| A | Notices the arrangement of Kester's fingers against the box and becomes sufficiently interested in hand anatomy to ask about his manual activities. | 0.04 |
-| B | Finds the unfamiliar name interesting and asks how it is spelt. | 0.05 |
-| C | Attention returns to Ink; addresses her through the closed door with familiar exasperation. | 0.07 |
-| **D** | Becomes conscious of the absurd social difficulty created by three years of silence and voices her uncertainty about introducing herself this late. | 0.06 |
-| E | Notices graphite on her fingers now that her hands are empty and silently rubs at it while processing the introduction. | 0.03 |
+**1. CONTINUING STATE**
 
-Reported draw: `0.6455703465` → **D**. Admits that introducing herself feels increasingly awkward; no introduction.
+V7.132 consulted, including all three reference banks. Second-person narration takes precedence over the controller's default third-person perspective.
 
-The original diagnostic notes that an earlier unweighted draw was unused.
+Sketch stands outside 4B. The package return is complete. Her intended brief interaction has unexpectedly become an introduction. Ink remains behind Sketch's closed apartment door, vocalising. Three years of mutual recognition without conversation precede this encounter.
+
+**2. EXPERIENCE DISCOVERY AND INDEPENDENT REACH**
+
+**2A — Noncanonical distribution: Sketch**
+
+- A — Notices the arrangement of Kester's fingers against the box and becomes sufficiently interested in hand anatomy to ask about his manual activities. p = 0.04
+- B — Finds the unfamiliar name interesting and asks how it is spelt. p = 0.05
+- C — Attention returns to Ink; addresses her through the closed door with familiar exasperation. p = 0.07
+- D — Becomes conscious of the absurd social difficulty created by three years of silence and voices her uncertainty about introducing herself this late. p = 0.06
+- E — Notices graphite on her fingers now that her hands are empty and silently rubs at it while processing the introduction. p = 0.03
+
+Ink's existing vocal behaviour continues. No separate material outcome frontier.
+
+**2B — Selected experience / outcome**
+
+External weighted draw: u = 0.6455703465.
+
+Selected: D. An earlier unweighted random value was unused; the selection above followed the fixed distribution.
+
+Sketch experiences mild embarrassment at the accumulated social inertia and an unusual impulse to acknowledge it aloud.
+
+**3. DECISION, MODE AND CLOSED LICENCE**
+
+IMMEDIATE. Speech: YES. Brief, candid observation concerning the delayed introduction. No additional question, invitation or relationship escalation. Ink remains inside her apartment. Frontier: Kester's opportunity to respond.
+
+**OOC — Continuity delta**
+
+Sketch now knows Kester's name. She has voluntarily acknowledged the awkwardness of their prolonged non-acquaintance but has not yet supplied her own name. Mild embarrassment accompanies the disclosure. The parcel is in Kester's possession. Both remain at 4B's doorway; Ink remains inside Sketch's apartment.
 
 </details>
 
@@ -914,17 +1184,49 @@ A faint smear of graphite runs along the side of her little finger. Another draw
 She glances sideways at the noise, then returns her attention to you, waiting.
 
 <details>
-<summary>Diagnostics — selected A</summary>
+<summary>Full diagnostics — selected A</summary>
 
-| ID | Possible experience and conduct | Weight |
-| --- | --- | ---: |
-| **A** | Practical curiosity about whether deliveries are being misdirected in both directions; asks Kester. | 0.060 |
-| B | Becomes conscious of graphite on her newly empty hands; rubs her fingers together while processing the introduction without speaking. | 0.045 |
-| C | Attention returns to Ink; calls through her apartment door with familiar, unguarded exasperation. | 0.080 |
-| D | Finds their longstanding hallway convention privately amusing; comments on the apparent efficiency of their mutual silence. | 0.055 |
-| E | Experiences an unusual impulse towards formal courtesy; introduces herself and offers a handshake. | 0.035 |
+**1. CONTINUING STATE**
 
-Reported draw: `0.11229335` → **A**. Asks about reciprocal package misdelivery; no introduction.
+V7.132 and all three reference banks consulted. Second-person narration as explicitly requested.
+
+Sketch has completed the package delivery. Her established preference for uncomplicated neighbourly interactions remains intact. Ink is behind her closed apartment door, vocalising. Kester has introduced himself following three years of nonverbal acquaintanceship.
+
+**2. EXPERIENCE DISCOVERY AND INDEPENDENT REACH**
+
+**2A — Noncanonical distribution: Sketch**
+
+- A — Practical curiosity about whether deliveries are being misdirected in both directions; asks Kester. p = 0.060
+- B — Becomes conscious of graphite on her newly empty hands; rubs her fingers together while processing the introduction without speaking. p = 0.045
+- C — Attention returns to Ink; calls through her apartment door with familiar, unguarded exasperation. p = 0.080
+- D — Finds their longstanding hallway convention privately amusing; comments on the apparent efficiency of their mutual silence. p = 0.055
+- E — Experiences an unusual impulse towards formal courtesy; introduces herself and offers a handshake. p = 0.035
+
+**2B — Selected experience**
+
+External weighted draw: u = 0.11229335.
+
+Selected: A.
+
+Practical curiosity arises concerning reciprocal delivery errors. Her existing social reserve persists. Ink's vocalising remains an ongoing process.
+
+No material outcome uncertainty requires adjudication.
+
+**3. DECISION, MODE AND CLOSED LICENCE**
+
+IMMEDIATE — Sketch asks whether her packages have also been delivered incorrectly.
+
+Speech: YES. Scope limited to the delivery question. No additional introduction, invitation or relationship advancement.
+
+Frontier: Kester's opportunity to respond.
+
+**OOC — Continuity delta**
+
+Sketch now knows Kester's name. She has raised the practical question of reciprocal package misdelivery but has not introduced herself.
+
+Both remain at 4B's doorway. The package is with Kester. Ink remains inside Sketch's apartment, seeking access through the closed door.
+
+The answer to Sketch's question remains open.
 
 </details>
 

@@ -28,6 +28,19 @@ The vanilla outputs are particularly repetitive in structure: reciprocate the in
 
 C permits different outcomes: the model no longer always completes the introduction and sometimes directs attention elsewhere. D also permits Sketch to begin leaving, consistent with her original purpose. Its candidate pools include artistic attention to the grip on the package, mimicking a hand pose, curiosity about name spelling and handshakes. None of the hand-study or handshake candidates was selected. These examples are encouraging evidence of richer candidate discovery, not proof that the banks always improve the final prose.
 
+### What changes in the candidate pool?
+
+The distinction between C and D is not simply that D proposes more unusual actions. Its candidates more often show a specific connection between a character's established interests and something happening in the immediate scene. In particular, Sketch is struggling with drawing hands, and Kester is holding a parcel. Three of D's five distributions explore that connection; none of C's five distributions do.
+
+| C: without banks | D: with banks |
+| --- | --- |
+| C4-D: Attention catches on graphite residue on her fingers; rubs it away during a silent interval. | D2-B: The mechanics of gripping the parcel catch her artistic attention; she silently replicates part of the hand position with her own fingers. |
+| C3-D: Becomes preoccupied with the elapsed time; questions whether it really has been three years. | D4-D: Becomes conscious of the absurd social difficulty created by three years of silence and voices her uncertainty about introducing herself this late. |
+
+These are illustrative contrasts, not matched pairs or a formal scoring of every candidate. C also contains specific ideas (asking about a delivery photograph or whether Ink can be heard through the wall), and some D candidates repeat C's ideas. The hand-related candidates in D are particularly promising because they turn a character trait into a concrete new experience without requiring Sketch to explain her artistic interests to Kester. The D4 candidate was selected and rendered; the hand-related candidates were not. The banks may be improving the material available to the selector even where the sampled response does not demonstrate that improvement. Conversely, C already proposed departure in four distributions, so the fact that only D actually departed in this batch is not by itself evidence that the banks enabled departure.
+
+### Limitations
+
 This is a small illustrative test, not a statistical benchmark. It tests one immediate turn, not long-term consistency, other models, or physical-outcome resolution. Output length and number of actions per turn also differ; preference for less polished prose is a subjective judgement. All ten reported draws map correctly to the selected candidate under proportional weighting. The document does not contain tool-execution logs, so this checks the arithmetic, not whether an external random draw actually occurred. D2 briefly voices Kester's name despite its licence restricting speech to Ink; the procedure is not perfectly enforced.
 
 ## Original test input

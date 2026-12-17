@@ -1,60 +1,105 @@
-# Living World RP Controller · V258
+# Living World RP Preset — V258 | GPT-6.2
 
-[**System prompt**](SYSTEM_PROMPT.txt) · [Five-way comparison](V7.132_vs_V258.md) · [Echidna, 11 turns](V258_Echidna.md) · [Lady Veyra, 7 turns](V258_Veyra.md)
+A system prompt I've been developing for roughly four months (258 revisions) with the primary aim of making RP on GPT much less predictable, whilst improving character individuality and reducing AI slop.
 
-I wanted NPCs I could get to know without being able to predict their next line. The controller gives them room to pursue their own interests, get sidetracked and come back to something you said several turns ago. You retain control of your character.
+- [System prompt](SYSTEM_PROMPT.txt)
+- [V7.132 vs V258 — 25 regenerations across five configurations](V7.132_vs_V258.md)
+- [Sustained RP — Echidna (11 turns)](V258_Echidna.md)
+- [Sustained RP — Lady Veyra (7 turns)](V258_Veyra.md)
+- [Analysis of the RP examples and methodology](V258_Three_Scene_Review.md)
 
-## Using it
+## What I'm trying to achieve
 
-I use **GPT-6.2 Sol High in ChatGPT** with Python available. The complete instructions, reference banks and selection code are in [SYSTEM_PROMPT.txt](SYSTEM_PROMPT.txt).
+Most RP prompts attempt to combat AI slop at the output level, i.e. banning particular phrases, reducing overly polished dialogue, therapy speech, etc. But after a while you can pretty much predict how the model is going to respond even if the dialogue and prose look slop free. The underlying narrative sequence is still predictable.
 
-1. Attach the file to your chat or add it to your Project. Use one controller version at a time.
-2. Supply your character card, setting and opening, or continue an existing RP.
-3. Tell the model which character you control. For example, I use an instruction along these lines.
+I've been trying to solve that further upstream, at the level of the actual possibilities the model generates in response to your input. I want characters to develop their own interests, pursue things that matter to them, get distracted, and do things I wouldn't have thought to write myself. Importantly, I want them to do all of that whilst remaining in character.
 
-> Consult the attached SYSTEM_PROMPT.txt before every RP continuation and use it as the governing controller. I control Kester. Write in second person. Preserve the existing scene and wait for my next message.
+The controller primarily does this by:
 
-The reply includes an out-of-character check, the fiction and a short record of what changed. The check can spoil the surprise. In the transcripts here, expand the notes above each reply to see the alternatives and the draw.
+- Generating genuinely distinct candidates using a reference library of human experiences, with substantially different associations across regenerations.
+- Randomly selecting a candidate, with adaptive weighting according to the character's motivations and circumstances.
+- Individualising the execution of that action, even if the candidate itself is quite conventional.
 
-For SillyTavern or other frontends, keep the whole file available to the model. If the model can't run Python, you can have your frontend draw from the fixed options and feed the result back before writing the scene. Without a random tool the controller calls the selection approximate. I haven't benchmarked other models or a native ST preset.
+It also maintains world continuity and player agency. NPCs don't have to respond to every input, and an NPC who's already doing something doesn't need to make another decision just because you've spoken.
 
-## What's changed since V7.132?
+## How to use it
 
-V7.132 already used random selection, inspired by [Verbalized Sampling](https://arxiv.org/abs/2510.01171). I kept seeing familiar options turn up under different explanations. V258 changes how the model finds possibilities, how it weights them and how it performs the one it picks.
+I've developed and tested the preset on GPT-6.2 Sol High in ChatGPT, with Python available.
 
-| Count | [V7.132](https://github.com/tryhardapple/GPT-6-Living-World-RP-Controller/blob/bd79aacbb7af99156d4e83a67c1e014bd3acfaa5/SYSTEM_PROMPT.txt) | V258 |
-|---|---:|---:|
-| Reference entries | 3,372 | 150 |
-| Reference tokens | 37,466 | 4,776 |
-| Remaining tokens | 7,837 | 8,685 |
-| **Full prompt** | **45,303** | **13,461** |
+1. Attach [SYSTEM_PROMPT.txt](SYSTEM_PROMPT.txt) to a chat or add it to a Project.
+2. Provide the character card, scenario and opening (or continue an existing RP).
+3. Specify which character you control. For instance:
 
-Counted using o200k_base. The 70% saving applies to the prompt itself. Per-turn checks still use context and output tokens. V258 is roughly the number of revisions since I started with GPT-5.6, including drafts that kept the same version number.
+> Consult the attached SYSTEM_PROMPT.txt before each RP continuation. I control Kester. Write in second person. Keep the existing scene as it stands and wait for my next message.
 
-### How an NPC gets a turn
+The preset is designed to present its OOC diagnostics in collapsible popovers where supported by the ChatGPT interface. This allows you to read the RP without immediately seeing the candidate possibilities, weights, selection and continuity record. Plain text diagnostics can also be used.
 
-- **ONGOING** carries an activity or decision forward. Everyone in a group has their own attention and timing. Speaking in a room doesn't automatically prompt a response from everyone present.
-- **EVERYDAY** gives an open choice five distinct possibilities. At least three must have a distinctive effect on what the character actually does. Those get weight 8, the others 1. At most one can ask the player for something and at least two don't address them.
-- **WEIGHTED** gives each live goal a share first, then divides it among ways to pursue that goal. Three ways of getting information can share 60% between them. A passing interest can become important enough to change the next decision.
+This is currently a standalone system prompt rather than a native SillyTavern preset. If adapting it to ST or another frontend, you'll need to consider how the external randomisation is handled. Without a random tool the controller can only approximate the selection. I haven't tested other models extensively.
 
-The model predicts five obvious continuations and seven familiar attempts at originality before looking elsewhere. Python deals five pairs of starting ideas. The model chooses relevant references freely and checks for repeated actions before the draw. Only the selected attempt enters the fiction. Material uncertainty about its success is resolved separately.
+## Examples
 
-The character can stumble, correct themselves or get it right in their own way. The scene stops at the next meaningful opportunity for the player to act. An unanswered question can stay unanswered.
+### Sketch — regenerating the same response
 
-## Read the tests
+The premise is fairly simple. A reserved art student returns a misdelivered parcel to her neighbour. Her cat is yelling behind her door, and the neighbour introduces himself after three years of just nodding at each other.
 
-| File | What to look for |
+| Configuration | Main outcomes across five regenerations |
 |---|---|
-| [Sketch comparison](V7.132_vs_V258.md) | Five runs each with the card alone, general instructions, sampling without banks, full V7.132 and full V258. Includes the original opening and all 25 replies. |
-| [Echidna's garden](V258_Echidna.md#turn-4) | Her interest in the stranger's expectations begins to affect the odds on turn four. Follow it through the conversation about dreams. |
-| [Veyra's interrogation](V258_Veyra.md#turn-4) | She plays one of the prisoner's officers, gets distracted and later uses information he volunteered. |
+| Vanilla GPT | 5 introductions; 4 also address the cat. |
+| Old controller, general RP instructions only | 5 introductions, all addressing the cat. |
+| Old controller + random selection, no banks | 2 introductions, 2 responses to the cat, 1 question about the cat being audible through the wall. |
+| Full V7.132 | 2 departures, 1 response to the cat, 1 comment about it being awkward to introduce herself, 1 question about deliveries. |
+| Full V258 | 2 studies of her own hand, 2 expressions of appreciation for the existing arrangement, 1 acoustic experiment in the hallway. |
 
-These are examples from play. The probabilities are fictional estimates. Five rerolls illustrate recurring ideas and don't establish how often they'll occur in other chats.
+The actual candidates are considerably more interesting than this table alone suggests. V258 retains some of the old candidates but generates much more specific possibilities, e.g. quietly meowing back at her cat to test its response whilst slightly embarrassed that her neighbour is there, or trying to work out which apartment number the delivery driver would have been able to see first.
 
-## Adapting the human experience banks
+[Full comparison, including all 25 V258 candidates, recurring candidates and actual RP outputs](V7.132_vs_V258.md).
 
-[A](SYSTEM_PROMPT.txt#L249) covers attention and conduct, [B](SYSTEM_PROMPT.txt#L290) distinguishes motives, [C](SYSTEM_PROMPT.txt#L327) suggests ways to act on circumstances and [D](SYSTEM_PROMPT.txt#L396) covers execution, mistakes and repair.
+### Sustained RP — character motivations
 
-For instance, [A06](SYSTEM_PROMPT.txt#L258) and [C04](SYSTEM_PROMPT.txt#L334) led to checking door numbers in [one run](V7.132_vs_V258.md#e1) and quietly meowing back at the cat in [another](V7.132_vs_V258.md#e4). Neither option won. It's worth comparing the losing options too.
+I think the sustained RP examples better illustrate what makes the controller fun to actually use.
 
-If you're adapting the banks, I'd love to see an entry, the scene you tried it in and what happened across a few rerolls. Examples where it keeps producing the same behaviour are particularly helpful.
+In [Echidna's garden](V258_Echidna.md#turn-8), I suggest I might be dreaming. Rather than explaining whether or not I am, she asks:
+
+> "Do the people in your dreams ever know things you don't?"
+>
+> "Things you could actually learn from them, I mean."
+
+This develops into a conversation about whether I can deliberately alter my expectations within my own dreams. Her interest in the subject develops throughout the RP and influences the weighting of later candidates. For once I'm having to actually think about how to respond.
+
+In [Veyra's interrogation](V258_Veyra.md#turn-4), a commander interrogating a captured enemy general decides to impersonate one of his officers as a means of getting information from him. She gets distracted by his ridiculous performance, continues impersonating him for her own amusement, then later makes use of the information he inadvertently gave her.
+
+[More detailed analysis of both examples](V258_Three_Scene_Review.md).
+
+## Human experience library
+
+The library is a particularly important part of the prompt. The idea is to get the model to draw on experiences and associations beyond the most salient ones for a particular character or situation.
+
+| Bank | Purpose | Entries |
+|---|---|---:|
+| [A](SYSTEM_PROMPT.txt#L249) | Behaviour and attention | 36 |
+| [B](SYSTEM_PROMPT.txt#L290) | Individual motivations and preferences | 32 |
+| [C](SYSTEM_PROMPT.txt#L327) | Recombining circumstances with changes in behaviour | 64 |
+| [D](SYSTEM_PROMPT.txt#L396) | Execution, mistakes and corrections | 18 |
+
+The model predicts conventional continuations and familiar attempts at originality, then explores alternatives using randomised starting points and freely chosen bank references. The references themselves aren't randomly assigned. The same references can produce entirely different candidates across regenerations.
+
+When a decision is fairly open (EVERYDAY), distinctive candidates get eight times the weighting of conventional candidates. When established motivations materially affect the decision (WEIGHTED), the relative weighting of those motivations is determined first and divided amongst the methods of pursuing them. This is important for sustained RP, where an NPC shouldn't suddenly stop caring about something just because an unrelated candidate is more creative.
+
+## Token count
+
+| | V7.132 | V258 |
+|---|---:|---:|
+| Bank entries | 3,372 | 150 |
+| Bank reference tokens | 37,466 | 4,776 |
+| Controller tokens (excluding banks) | 7,837 | 8,685 |
+| Total tokens | 45,303 | 13,461 |
+
+The prompt itself is approximately 70% smaller (counted with o200k_base). The actual instructions are slightly longer; the reduction came from reworking the banks. Per-turn diagnostics still consume tokens.
+
+## For other prompt makers
+
+I'd be particularly interested to see people adapt the human experience library concept into their own prompts. I suspect Opus/Fable would be suitable for adapting similar methodology, though this controller is written in a very GPT-specific way and the comparisons here are from GPT-6.2.
+
+Perhaps as a community we can develop a collective human experience bank and refine it through testing on different models and prompts. If you're interested in the methodology, [the comparison](V7.132_vs_V258.md#how-the-reference-banks-contributed) illustrates how the same bank entries produce different candidates, and [the sustained RP analysis](V258_Three_Scene_Review.md) shows how adaptive weighting works.
+
+[Original Reddit discussion](https://www.reddit.com/r/SillyTavernAI/comments/1ylfgac/killing_ai_slop_with_dynamite_this_time_much_less/).

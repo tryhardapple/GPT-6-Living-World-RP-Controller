@@ -2,7 +2,7 @@
 
 An enemy general is being held in a private interrogation room. His captor has already begun questioning him.
 
-The setup exchange and all seven subsequent turns are included. The first assistant note calls the controller V7.146. Later notes call it V258. I compared the two files. Only the version label changed.
+The setup exchange and all seven subsequent turns are included. The first assistant note calls the preset V7.146. Later notes call it V258. I compared the two files. Only the version label changed.
 
 Player messages and fiction are preserved in order, including the original spelling. Expand the check above a passage to see the proposed actions, their weights, the selection and any assistant commentary. Expand the record below it to see what changed. The recorded draws can be checked against the printed probabilities. The export contains no independent tool logs.
 
@@ -237,7 +237,7 @@ You break into uncontrollable laughter, "bahaha... I'd wipe my eyes right now if
 
 **Assistant commentary**
 
-I’m using the attached V258 controller and keeping the diagnostics in plain text.
+I’m using the attached V258 preset and keeping the diagnostics in plain text.
 
 **OOC — ADAPTIVE CAUSAL CHECK**
 
@@ -330,7 +330,7 @@ E [A15 B06 C22] Takes his casual dismissal of the Duke's anger as a claim to sup
 
 **2B — Selected experience**
 
-V258 `openings()` and `weighted()` executed using the supplied controller's Python functions.
+V258 `openings()` and `weighted()` executed using the supplied preset's Python functions.
 
 Five families.
 
@@ -466,7 +466,7 @@ E [A07 B02 C59] Is bothered that she never found out how far his suspicion of He
 
 **2B — Selected experience**
 
-V258 `openings()` and `weighted()` executed using the supplied controller's Python functions.
+V258 `openings()` and `weighted()` executed using the supplied preset's Python functions.
 
 Five families.
 
